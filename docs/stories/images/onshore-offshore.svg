@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="340" viewBox="0 0 700 340" font-family="Helvetica, Arial, sans-serif">
+  <rect width="700" height="340" fill="#ffffff"/>
+  <text x="175" y="40" text-anchor="middle" fill="#1a1a1a" font-size="20">Onshore</text>
+  <text x="525" y="40" text-anchor="middle" fill="#1a1a1a" font-size="20">Offshore</text>
+  <line x1="350" y1="55" x2="350" y2="330" stroke="#cc0000" stroke-width="3.5"/>
+  <g stroke="#1a1a1a" fill="#ffffff">
+    <rect x="90" y="80" width="120" height="56" rx="6" stroke-width="2"/>
+    <rect x="250" y="80" width="120" height="56" rx="6" stroke-width="2"/>
+    <rect x="430" y="80" width="120" height="56" rx="6" stroke-width="2"/>
+    <rect x="430" y="180" width="120" height="50" rx="6" stroke-width="2"/>
+    <rect x="430" y="250" width="120" height="50" rx="6" stroke-width="2"/>
+  </g>
+  <g fill="#1a1a1a" font-size="17" text-anchor="middle">
+    <text x="150" y="113">User</text>
+    <text x="310" y="113">BA</text>
+    <text x="490" y="105">Dev Lead</text>
+    <text x="490" y="210">Dev</text>
+    <text x="490" y="280">Dev</text>
+  </g>
+  <line x1="210" y1="108" x2="250" y2="108" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="250,108 240,103 240,113" fill="#1a1a1a"/>
+  <line x1="370" y1="108" x2="430" y2="108" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="430,108 420,103 420,113" fill="#1a1a1a"/>
+  <line x1="490" y1="136" x2="490" y2="180" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="490,180 485,170 495,170" fill="#1a1a1a"/>
+  <line x1="490" y1="230" x2="490" y2="250" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="490,250 485,240 495,240" fill="#1a1a1a"/>
+</svg>
