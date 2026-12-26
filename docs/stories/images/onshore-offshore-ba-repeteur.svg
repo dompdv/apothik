@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="340" viewBox="0 0 700 340" font-family="Helvetica, Arial, sans-serif">
+  <rect width="700" height="340" fill="#ffffff"/>
+  <text x="175" y="40" text-anchor="middle" fill="#1a1a1a" font-size="20">Onshore</text>
+  <text x="525" y="40" text-anchor="middle" fill="#1a1a1a" font-size="20">Offshore</text>
+  <line x1="350" y1="55" x2="350" y2="330" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray="8 5"/>
+  <g stroke="#1a1a1a" fill="#ffffff">
+    <rect x="60" y="80" width="110" height="56" rx="6" stroke-width="2"/>
+    <rect x="210" y="80" width="110" height="56" rx="6" stroke-width="2"/>
+    <rect x="390" y="80" width="110" height="56" rx="6" stroke-width="2"/>
+    <rect x="540" y="80" width="120" height="56" rx="6" stroke-width="2"/>
+    <rect x="540" y="180" width="120" height="50" rx="6" stroke-width="2"/>
+    <rect x="540" y="250" width="120" height="50" rx="6" stroke-width="2"/>
+  </g>
+  <g fill="#1a1a1a" font-size="17" text-anchor="middle">
+    <text x="115" y="113">User</text>
+    <text x="265" y="113">BA</text>
+    <text x="445" y="113">BA</text>
+    <text x="600" y="105">Dev Lead</text>
+    <text x="600" y="210">Dev</text>
+    <text x="600" y="280">Dev</text>
+  </g>
+  <g fill="#cc0000" font-size="20" font-weight="bold">
+    <text x="265" y="72">1</text>
+    <text x="445" y="72">2</text>
+  </g>
+  <line x1="170" y1="108" x2="210" y2="108" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="210,108 200,103 200,113" fill="#1a1a1a"/>
+  <line x1="320" y1="108" x2="390" y2="108" stroke="#cc0000" stroke-width="3"/>
+  <polygon points="390,108 379,102 379,114" fill="#cc0000"/>
+  <line x1="500" y1="108" x2="540" y2="108" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="540,108 530,103 530,113" fill="#1a1a1a"/>
+  <line x1="600" y1="136" x2="600" y2="180" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="600,180 595,170 605,170" fill="#1a1a1a"/>
+  <line x1="600" y1="230" x2="600" y2="250" stroke="#1a1a1a" stroke-width="2"/>
+  <polygon points="600,250 595,240 605,240" fill="#1a1a1a"/>
+</svg>
