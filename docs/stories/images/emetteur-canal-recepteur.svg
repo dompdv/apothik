@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="260" viewBox="0 0 680 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="680" height="260" fill="#ffffff"/>
+  <g stroke="#1a1a1a" fill="#ffffff">
+    <rect x="60" y="70" width="150" height="60" rx="6" stroke-width="2"/>
+    <rect x="470" y="70" width="150" height="60" rx="6" stroke-width="2"/>
+  </g>
+  <g fill="#1a1a1a" font-size="17" text-anchor="middle">
+    <text x="135" y="98">Émetteur A</text>
+    <text x="545" y="98">Récepteur B</text>
+  </g>
+  <line x1="210" y1="100" x2="470" y2="100" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="340" y="60" text-anchor="middle" fill="#1a1a1a" font-size="17">Canal</text>
+  <line x1="250" y1="100" x2="400" y2="100" stroke="#0055aa" stroke-width="2.5" marker-end="none"/>
+  <polygon points="420,100 406,93 406,107" fill="#0055aa"/>
+  <line x1="430" y1="122" x2="280" y2="122" stroke="#cc0000" stroke-width="2.5" stroke-dasharray="none"/>
+  <polygon points="260,122 274,115 274,129" fill="#cc0000"/>
+  <text x="340" y="150" text-anchor="middle" fill="#0055aa" font-size="14">flux d'information</text>
+  <text x="340" y="200" text-anchor="middle" fill="#1a1a1a" font-size="16">Flux d'information nécessaires</text>
+</svg>
