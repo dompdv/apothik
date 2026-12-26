@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="240" fill="#ffffff"/>
+  <path d="M 90 95 C 220 25, 540 25, 670 95" fill="none" stroke="#cc0000" stroke-width="2" stroke-dasharray="none"/>
+  <text x="380" y="38" text-anchor="middle" fill="#cc0000" font-size="17">Cycle de vie</text>
+  <g stroke="#1a1a1a" fill="#ffffff">
+    <rect x="20" y="100" width="130" height="52" rx="6" stroke-width="2"/>
+    <rect x="175" y="100" width="130" height="52" rx="6" stroke-width="2"/>
+    <rect x="330" y="100" width="130" height="52" rx="6" stroke-width="2"/>
+    <rect x="485" y="100" width="130" height="52" rx="6" stroke-width="2"/>
+    <rect x="640" y="100" width="110" height="52" rx="6" stroke-width="2"/>
+  </g>
+  <g fill="#1a1a1a" font-size="16" text-anchor="middle">
+    <text x="85" y="131">Besoin</text>
+    <text x="240" y="131">Exigences</text>
+    <text x="395" y="131" font-size="14">Spécif. Fonct.</text>
+    <text x="550" y="131">Conception</text>
+    <text x="695" y="131" font-size="14">Implémentation</text>
+  </g>
+  <g stroke="#1a1a1a" stroke-width="2">
+    <line x1="150" y1="126" x2="173" y2="126"/>
+    <line x1="305" y1="126" x2="328" y2="126"/>
+    <line x1="460" y1="126" x2="483" y2="126"/>
+    <line x1="615" y1="126" x2="638" y2="126"/>
+  </g>
+  <g fill="#1a1a1a">
+    <polygon points="173,126 164,121 164,131"/>
+    <polygon points="328,126 319,121 319,131"/>
+    <polygon points="483,126 474,121 474,131"/>
+    <polygon points="638,126 629,121 629,131"/>
+  </g>
+  <text x="395" y="185" text-anchor="middle" fill="#cc0000" font-size="16">Spécif. techniq.</text>
+  <line x1="395" y1="152" x2="395" y2="165" stroke="#cc0000" stroke-width="1.5"/>
+</svg>
